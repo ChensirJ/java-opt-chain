@@ -31,7 +31,7 @@ If any link is `null`/`undefined`, the expression short-circuits instead of thro
 - **groupId:** `io.github.chensirj`
 - **version:** `0.2.0-SNAPSHOT`
 - **Java:** 17+
-- **License:** Apache-2.0 (`LICENSE`). Publishing steps are in [RELEASING.md](RELEASING.md). The demo module is not published.
+- **License:** [MITNC-1.1](LICENSE). Publishing steps are in [RELEASING.md](RELEASING.md). The demo module is not published.
 
 The IDEA plugin is **not** part of the Maven reactor; `mvn test` only builds the annotation, plugin, and demo modules.
 
@@ -360,3 +360,7 @@ Markers travel with the bytecode, so the annotation on the enclosing method is n
 - `io.github.chensirj.optchain.demo.OptChainPreciseExamples`
 - `io.github.chensirj.optchain.demo.OptChainDemoMain`
 - `io.github.chensirj.optchain.idea.*` (IDEA extension points)
+
+## License scope
+
+MITNC-1.1 applies only to original project material that the project copyright holder has authority to relicense. Third-party material, dependencies, and assets remain subject to their respective licenses. The Gradle Wrapper remains under [Apache License 2.0](LICENSE-APACHE). See [LICENSE](LICENSE).
